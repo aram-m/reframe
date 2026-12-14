@@ -1,0 +1,7 @@
+{
+  "name": "reframe",
+  "description": "Get the expert words for what you're asking, see your request rewritten with them, and say go. Built on pstack's reframe (Lauren Tan) and Emil Kowalski's animation vocabulary.",
+  "version": "1.1.0",
+  "license": "MIT",
+  "keywords": ["prompting", "vocabulary", "reframe", "skills"]
+}

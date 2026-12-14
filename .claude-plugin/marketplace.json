@@ -1,0 +1,12 @@
+{
+  "name": "reframe",
+  "description": "/reframe: expert words for your request, a rewrite, then go.",
+  "owner": { "name": "Aram Muradyan" },
+  "plugins": [
+    {
+      "name": "reframe",
+      "source": "./",
+      "description": "Get the expert words for what you're asking, see your request rewritten with them, and say go."
+    }
+  ]
+}
